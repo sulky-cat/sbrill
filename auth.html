@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<title>Авторизация</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<link rel="stylesheet" href="css/style.min.css">
+	<link rel="shortcut icon" href="favicon.ico">
+	<meta name="viewport" content="width=device-width">
+</head>
+
+<body>
+	<div class="wrapper">
+		<header class="wrapper__header header">
+			<div class="header__container">
+				<div class="header__top">
+					<button type="button" class="burger-btn" data-burger="open">
+						<span></span>
+					</button>
+					<nav class="burger-menu">
+						<button type="button" class="burger-menu__btn burger-btn" data-burger="close">
+							<span></span>
+						</button>
+						<a href="tel:+74993806064" class="burger-menu__link burger-menu__link_phone">
+							+7 499 380 60 64
+						</a>
+						<a href="#" class="burger-menu__link burger-menu__link_map">
+							Москва, ул. Смольная, 12
+						</a>
+						<button class="burger-menu__go-catalog" type="button" data-catalog="catalog-1">Каталог</button>
+						<ul class="burger-menu__list">
+							<li class="burger-menu__item"><a class="" href="#">Гарантии</a></li>
+							<li class="burger-menu__item"><a class="" href="#">Как купить</a></li>
+							<li class="burger-menu__item"><a class="" href="#">Блог</a></li>
+							<li class="burger-menu__item"><a class="" href="#">Контакты</a></li>
+						</ul>
+						<div class="burger-menu__sicial">
+							<a href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-wa"></use>
+								</svg>
+							</a>
+							<a href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-telegram"></use>
+								</svg>
+							</a>
+							<a class="long" href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-vk"></use>
+								</svg>
+							</a>
+							<a href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-message"></use>
+								</svg>
+							</a>
+						</div>
+						<div id="catalog-1" class="burger-menu__catalog-menu catalog-burger">
+							<button class="catalog-burger__back catalog-burger__back_hid" data-catalog="catalog-1">Назад</button>
+							<ul class="catalog-burger__catalog">
+								<li class="catalog-burger__item"><button data-catalog="catalog-2" type="button">Бриллианты</button></li>
+								<li class="catalog-burger__item"><a href="#">Кольца</a></li>
+								<li class="catalog-burger__item"><a href="#">Подвески</a></li>
+								<li class="catalog-burger__item"><a href="#">Серьги</a></li>
+								<li class="catalog-burger__item"><a href="#">На заказ</a></li>
+								<li class="catalog-burger__item"><a href="#">Опт</a></li>
+							</ul>
+						</div>
+						<div id="catalog-2" class="burger-menu__catalog-menu catalog-burger">
+							<button class="catalog-burger__back" data-catalog="catalog-2">Назад</button>
+							<ul class="catalog-burger__catalog">
+								<li class="catalog-burger__item"><a href="#">Пункт 1</a></li>
+								<li class="catalog-burger__item"><a href="#">Пунтк 2</a></li>
+							</ul>
+						</div>
+					</nav>
+					<a href="tel:+74993806064" class="header__phone">
+						<svg>
+							<use xlink:href="img/icons/icons.svg#svg-phone"></use>
+						</svg>
+					</a>
+					<a href="#" class="header__logo-mob"> </a>
+					<div class="header__account">
+						<a href="#" class="header__user">
+							<svg>
+								<use xlink:href="img/icons/icons.svg#svg-user"></use>
+							</svg>
+						</a>
+						<a href="#" class="header__cart">
+							<svg>
+								<use xlink:href="img/icons/icons.svg#svg-cart"></use>
+							</svg>
+							<span>8</span>
+						</a>
+					</div>
+				</div>
+				<div class="header__bottom">
+					<a href="#" class="header__logo logo" data-da=".header__logo-mob,991.98">
+						<span>
+							Северная
+							Бриллиантовая
+							компания
+						</span>
+					</a>
+					<ul class="header__catalog">
+						<li class="header__item text-ui"><a href="#">Бриллианты</a></li>
+						<li class="header__item text-ui"><a href="#">Кольца</a></li>
+						<li class="header__item text-ui"><a href="#">Подвески</a></li>
+						<li class="header__item text-ui"><a href="#">Серьги</a></li>
+						<li class="header__item text-ui"><a href="#">На заказ</a></li>
+						<li class="header__item text-ui"><a href="#">Опт</a></li>
+					</ul>
+					<button class="header__more-btn" type="button" data-catalog="catalog-1">•••</button>
+					<!-- .header__more -->
+				</div>
+			</div>
+		</header>
+		<div class="wrapper__breadcrumbs breadcrumbs">
+			<div class="breadcrumbs__container">
+				<ul class="breadcrumbs__list">
+					<li class="breadcrumbs__item"><a href="#">Главная</a></li>
+					<li class="breadcrumbs__item"><a>Бриллианты</a></li>
+				</ul>
+			</div>
+		</div>
+		<main class="wrapper__page page">
+			<section class="page__authorization authorization">
+				<div class="authorization__container">
+					<h1 class="authorization__title title">Вход в личный кабинет</h1>
+					<form action="#" class="authorization__form form">
+						<div class="form__row form__row_short">
+							<div class="input-wrapper">
+								<!-- Класс для валидированной форма input_ok, с ошибкой input_error -->
+								<input id="1" type="text" name="form[]" placeholder="Имя *" value="" required class="input">
+								<label for="1">Имя *</label>
+								<button type="reset">
+									<svg>
+										<use xlink:href="img/icons/icons.svg#svg-close"></use>
+									</svg>
+								</button>
+							</div>
+						</div>
+						<div class="form__row form__row_short">
+							<div class="input-wrapper">
+								<!-- Класс для валидированной форма input_ok, с ошибкой input_error -->
+								<input id="2" type="password" name="form[]" placeholder="Пароль *" value="" required class="input">
+								<label for="2">Пароль *</label>
+								<button type="reset">
+									<svg>
+										<use xlink:href="img/icons/icons.svg#svg-close"></use>
+									</svg>
+								</button>
+							</div>
+						</div>
+						<div class="form__row form__row_mid">
+							<div class="checkbox">
+								<input id="c_1" class="checkbox__input" type="checkbox" value="1" name="form[]">
+								<label for="c_1" class="checkbox__label"><span class="checkbox__text">Запомнить меня </span></label>
+							</div>
+							<a href="#" class="form__link form__link_pc link">Регистрация</a>
+						</div>
+						<div class="form__row form__row_b-gap form__row_mid">
+							<button class="form__button btn" type="submit">Войти</button>
+							<a href="#" class="form__link link">Восстановить пароль</a>
+						</div>
+						<a href="#" class="form__link form__link_mob link">Регистрация</a>
+					</form>
+				</div>
+			</section>
+		</main>
+		<footer class="wrapper__footer footer">
+			<div class="footer__container">
+				<ul class="footer__list">
+					<li class="footer__item"><a href="#">О компании</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+				</ul>
+				<ul class="footer__list">
+					<li class="footer__item"><a href="#">О компании</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+				</ul>
+				<span class="footer__copy">© 2002-2021 Северная бриллиантовая компания</span>
+			</div>
+		</footer>
+	</div>
+	<script src="js/app.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="shortcut icon" href="favicon.ico">
+	<title>Верстка «Северная Бриллиантовая компания»</title>
+</head>
+
+<body>
+	<div class="rootpage">
+		<h1>Верстка «Северная Бриллиантовая компания»</h1>
+		<h2>Готовые страницы:</h2>
+		<ol class="rootpage__list">
+			<li><a target="_blank" href="home.html">Главная. (1 Page main)</a></li>
+			<li><a target="_blank" href="category-brill.html">Категории. Бриллианты. (2 Page category_brilliant)</a></li>
+			<li><a target="_blank" href="category-products.html">Категории. Изделия. (3 Page category_izdelie)</a></li>
+			<li><a target="_blank" href="single-product-brill.html">Страница продукта. Бриллиант. (4 Page product_brilliant)</a></li>
+			<li><a target="_blank" href="single-product-ring.html">Страница продукта. Кольцо. (5 Page product_izdelie)</a></li>
+			<li><a target="_blank" href="contacts.html">Контакты. (6 Page contacts)</a></li>
+			<li><a target="_blank" href="blog.html">Блог. (7 Page blog)</a></li>
+			<li><a target="_blank" href="auth.html">Авторизация. (8 Page auth)</a></li>
+			<li><a target="_blank" href="reg.html">Регистрация. (9 Page auth_reg)</a></li>
+			<li><a target="_blank" href="auth-forgot.html">Восстановление пароля. (10 Page auth_forgot_p)</a></li>
+			<li><a target="_blank" href="personal.html">Личный кабинет. (11 Page personal)</a></li>
+			<li><a target="_blank" href="personal-cart.html">Корзина. (12 Page personal_сart)</a></li>
+			<li><a target="_blank" href="personal-order.html">Персональный заказ (13 Page personal_order_make)</a></li>
+			<li><a target="_blank" href="my-orders.html">Мои заказы. (14 Page personal_order)</a></li>
+			<li><a target="_blank" href="subscribe.html">Подписки. (15 Page personal_subscribe)</a></li>
+			<li><a target="_blank" href="personal-profile.html">Профиль. (16 Page personal_profile)</a></li>
+			<li><a target="_blank" href="order-detail.html">Детали заказа. (18 Page personal_order_detail)</a></li>
+		</ol>
+		<div class="rootpage__items">
+			<div class="rootpage__tnx">
+				<h2>Спасибо за заказ!</h2>
+				<p>Буду рад хорошему отзыву.</p>
+				<p>Обращайтесь еще!</p>
+			</div>
+			<div class="rootpage__contacts">
+				<h2>Мои контакты:</h2>
+				<p>Weblancer: <a href="https://www.weblancer.net/users/hmuryi_koot/">hmuryi_koot</a></p>
+				<p>Telegram: <a href="https://t.me/hmuryikoot">hmuryikoot</a></p>
+			</div>
+		</div>
+	</div>
+</body>
+<style>
+	@charset "UTF-8";
+	@import url("https://fonts.googleapis.com/css?family=Montserrat:regular,700&display=swap");
+
+	*,
+	*::before,
+	*::after {
+		padding: 0px;
+		margin: 0px;
+		border: 0px;
+		box-sizing: border-box;
+	}
+
+	html,
+	body {
+		height: 100%;
+		margin: 0;
+		padding: 0;
+		min-width: 320px;
+		width: 100%;
+		color: #212121;
+		background-color: #F5F4ED;
+	}
+
+	body {
+		font-family: Montserrat;
+		font-size: 100%;
+		line-height: 1;
+		font-size: 1rem;
+	}
+
+	a {
+		text-decoration: underline;
+		color: #c4bd3b;
+	}
+
+	a:visited {
+		text-decoration: underline;
+		color: #807e4f;
+	}
+
+	a:hover {
+		text-decoration: none;
+	}
+
+	ul {
+		padding-left: 20px;
+	}
+
+	ul li {
+		/* list-style: none; */
+	}
+
+	img {
+		vertical-align: top;
+	}
+
+	.wrapper {
+		width: 100%;
+		min-height: 100%;
+		overflow: hidden;
+	}
+
+	.rootpage {
+		padding: 30px 40px;
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	@media (max-width: 767px) {
+		.rootpage {
+			padding: 30px 15px;
+		}
+	}
+
+	h1 {
+		color: #E65459;
+		font-size: 2.5rem;
+		margin: 0px 0px 1.25rem 0px;
+	}
+
+	@media (max-width: 767px) {
+		h1 {
+			font-size: 1.85rem;
+			margin: 0px 0px 1.25rem 0px;
+		}
+	}
+
+	h2 {
+		color: #E65459;
+		font-size: 1.25rem;
+		margin: 0px 0px 1rem 0px;
+	}
+
+	@media (max-width: 767px) {
+		h2 {
+			font-size: 1.125rem;
+			margin: 0px 0px 1rem 0px;
+		}
+	}
+
+	.rootpage__info {
+		line-height: 140%;
+		margin: 0px 0px 1.5rem 0px;
+	}
+
+	.rootpage__list {
+		margin: 0px 0px 2.25rem 1.25rem;
+	}
+
+	.rootpage__list li:not(:last-child) {
+		margin: 0px 0px 15px 0px;
+	}
+
+	.rootpage__items {
+		display: flex;
+		justify-content: space-between;
+		column-gap: 30px;
+	}
+
+	.rootpage__contacts,
+	.rootpage__tnx {
+		height: 100%;
+		border-radius: 10px;
+		padding: 20px;
+		line-height: 140%;
+		background: #B7D9E3;
+	}
+
+	@media (max-width: 767px) {
+
+		.rootpage__contacts,
+		.rootpage__tnx {
+			border-radius: 40px;
+			padding: 20px;
+
+		}
+	}
+
+	.rootpage__contacts {}
+
+	.rootpage__contacts a {
+		color: #E65459;
+	}
+
+	.rootpage__tnx {}
+</style>
+
+</html>

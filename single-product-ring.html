@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<title>Страница продукта. Кольцо.</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<link rel="stylesheet" href="css/style.min.css">
+	<link rel="shortcut icon" href="favicon.ico">
+	<meta name="viewport" content="width=device-width">
+</head>
+
+<body>
+	<div class="wrapper">
+		<header class="wrapper__header header">
+			<div class="header__container">
+				<div class="header__top">
+					<button type="button" class="burger-btn" data-burger="open">
+						<span></span>
+					</button>
+					<nav class="burger-menu">
+						<button type="button" class="burger-menu__btn burger-btn" data-burger="close">
+							<span></span>
+						</button>
+						<a href="tel:+74993806064" class="burger-menu__link burger-menu__link_phone">
+							+7 499 380 60 64
+						</a>
+						<a href="#" class="burger-menu__link burger-menu__link_map">
+							Москва, ул. Смольная, 12
+						</a>
+						<button class="burger-menu__go-catalog" type="button" data-catalog="catalog-1">Каталог</button>
+						<ul class="burger-menu__list">
+							<li class="burger-menu__item"><a class="" href="#">Гарантии</a></li>
+							<li class="burger-menu__item"><a class="" href="#">Как купить</a></li>
+							<li class="burger-menu__item"><a class="" href="#">Блог</a></li>
+							<li class="burger-menu__item"><a class="" href="#">Контакты</a></li>
+						</ul>
+						<div class="burger-menu__sicial">
+							<a href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-wa"></use>
+								</svg>
+							</a>
+							<a href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-telegram"></use>
+								</svg>
+							</a>
+							<a class="long" href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-vk"></use>
+								</svg>
+							</a>
+							<a href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-message"></use>
+								</svg>
+							</a>
+						</div>
+						<div id="catalog-1" class="burger-menu__catalog-menu catalog-burger">
+							<button class="catalog-burger__back catalog-burger__back_hid" data-catalog="catalog-1">Назад</button>
+							<ul class="catalog-burger__catalog">
+								<li class="catalog-burger__item"><button data-catalog="catalog-2" type="button">Бриллианты</button></li>
+								<li class="catalog-burger__item"><a href="#">Кольца</a></li>
+								<li class="catalog-burger__item"><a href="#">Подвески</a></li>
+								<li class="catalog-burger__item"><a href="#">Серьги</a></li>
+								<li class="catalog-burger__item"><a href="#">На заказ</a></li>
+								<li class="catalog-burger__item"><a href="#">Опт</a></li>
+							</ul>
+						</div>
+						<div id="catalog-2" class="burger-menu__catalog-menu catalog-burger">
+							<button class="catalog-burger__back" data-catalog="catalog-2">Назад</button>
+							<ul class="catalog-burger__catalog">
+								<li class="catalog-burger__item"><a href="#">Пункт 1</a></li>
+								<li class="catalog-burger__item"><a href="#">Пунтк 2</a></li>
+							</ul>
+						</div>
+					</nav>
+					<a href="tel:+74993806064" class="header__phone">
+						<svg>
+							<use xlink:href="img/icons/icons.svg#svg-phone"></use>
+						</svg>
+					</a>
+					<a href="#" class="header__logo-mob"> </a>
+					<div class="header__account">
+						<a href="#" class="header__user">
+							<svg>
+								<use xlink:href="img/icons/icons.svg#svg-user"></use>
+							</svg>
+						</a>
+						<a href="#" class="header__cart">
+							<svg>
+								<use xlink:href="img/icons/icons.svg#svg-cart"></use>
+							</svg>
+							<span>8</span>
+						</a>
+					</div>
+				</div>
+				<div class="header__bottom">
+					<a href="#" class="header__logo logo" data-da=".header__logo-mob,991.98">
+						<span>
+							Северная
+							Бриллиантовая
+							компания
+						</span>
+					</a>
+					<ul class="header__catalog">
+						<li class="header__item text-ui"><a href="#">Бриллианты</a></li>
+						<li class="header__item text-ui"><a href="#">Кольца</a></li>
+						<li class="header__item text-ui"><a href="#">Подвески</a></li>
+						<li class="header__item text-ui"><a href="#">Серьги</a></li>
+						<li class="header__item text-ui"><a href="#">На заказ</a></li>
+						<li class="header__item text-ui"><a href="#">Опт</a></li>
+					</ul>
+					<button class="header__more-btn" type="button" data-catalog="catalog-1">•••</button>
+					<!-- .header__more -->
+				</div>
+			</div>
+		</header>
+		<div class="wrapper__breadcrumbs breadcrumbs">
+			<div class="breadcrumbs__container">
+				<ul class="breadcrumbs__list">
+					<li class="breadcrumbs__item"><a href="#">Главная</a></li>
+					<li class="breadcrumbs__item"><a>Бриллианты</a></li>
+				</ul>
+			</div>
+		</div>
+		<main class="wrapper__page page">
+			<section class="page__single-product single-product">
+				<div class="single-product__container">
+					<h1 class="single-product__title title">Кольцо с бриллиантовой дорожкой Вечность</h1>
+					<div class="single-product__columns">
+						<article class="single-product__swiper card-product">
+							<div data-swiper class="card-product__swiper">
+								<div data-swiper-wrapper class="card-product__swiper-wrapper">
+									<div data-swiper-slide class="card-product__swiper-slide">
+										<div class="card-product__picture">
+											<img src="img/card/02.png" alt="product-card">
+										</div>
+									</div>
+									<div data-swiper-slide class="card-product__swiper-slide">
+										<div class="card-product__picture">
+											<img src="img/card/02.png" alt="product-card">
+										</div>
+									</div>
+									<div data-swiper-slide class="card-product__swiper-slide">
+										<div class="card-product__picture">
+											<img src="img/card/02.png" alt="product-card">
+										</div>
+									</div>
+								</div>
+								<div class="card-product__swiper-pagination"></div>
+							</div>
+							<h4 class="card-product__title hidden">Бриллиант Радиант 0.31 карат 5/5 G VS1</h4>
+						</article>
+						<div class="single-product__info product-info">
+							<div class="product-info__selects">
+								<div class="product-info__select select-product-info">
+									<span class="select-product-info__label">Форма бриллианта</span>
+									<select data-scroll name="form[]" class="form">
+										<option value="1" selected>Круглый</option>
+										<option value="2">Круглый №2</option>
+										<option value="3">Круглый №3</option>
+										<option value="4">Круглый №4</option>
+									</select>
+								</div>
+								<div class="product-info__select select-product-info">
+									<span class="select-product-info__label">Форма бриллианта</span>
+									<select data-scroll name="form[]" class="form">
+										<option value="1" selected>0,2</option>
+										<option value="2">0,2 №2</option>
+										<option value="3">0,2 №3</option>
+										<option value="4">0,2 №4</option>
+									</select>
+								</div>
+								<div class="product-info__select select-product-info">
+									<span class="select-product-info__label">Цвет бриллианта</span>
+									<select data-scroll name="form[]" class="form">
+										<option value="1" selected>4 / G</option>
+										<option value="2">4 / G №2</option>
+										<option value="3">4 / G №3</option>
+										<option value="4">4 / G №4</option>
+										<option value="4">4 / G №4</option>
+										<option value="4">4 / G №4</option>
+										<option value="4">4 / G №4</option>
+										<option value="4">4 / G №4</option>
+										<option value="4">4 / G №4</option>
+									</select>
+								</div>
+								<div class="product-info__select select-product-info">
+									<span class="select-product-info__label">Чистота бриллианта</span>
+									<select data-scroll name="form[]" class="form">
+										<option value="1" selected>4 / VS1</option>
+										<option value="2">4 / VS1 №2</option>
+										<option value="3">4 / VS1 №3</option>
+										<option value="4">4 / VS1 №4</option>
+									</select>
+								</div>
+								<div class="product-info__select select-product-info">
+									<span class="select-product-info__label">Металл оправы</span>
+									<select data-scroll name="form[]" class="form">
+										<option value="1" selected>Белое золото 585</option>
+										<option value="2">Белое золото 585 №2</option>
+										<option value="3">Белое золото 585 №3</option>
+										<option value="4">Белое золото 585 №4</option>
+									</select>
+								</div>
+								<div class="product-info__select select-product-info">
+									<span class="select-product-info__label">Размер оправы</span>
+									<select data-scroll name="form[]" class="form">
+										<option value="1" selected>16.5</option>
+										<option value="2">16.5 №2</option>
+										<option value="3">16.5 №3</option>
+										<option value="4">16.5 №4</option>
+									</select>
+								</div>
+							</div>
+							<div class="product-info__sticky">
+								<div class="product-info__prices">
+									<span class="product-info__price price">1 240 810 руб.</span>
+									<span class="product-info__price price price-old">1 440 810 руб.</span>
+								</div>
+								<button class="product-info__button btn" type="button">В корзину</button>
+							</div>
+							<div class="product-info__text main-text">
+								<p>Данное кольцо изготовим под заказ
+									из&nbsp;золота 585 или 50&nbsp;пробы,
+									или платины 950 пробы
+									по&nbsp;индивидуальным размерам.
+									Цена указана за&nbsp;вариант из&nbsp;золота 585&nbsp;пробы. Масса кольца&nbsp;&mdash; от&nbsp;2,0 до&nbsp;2.5&nbsp;гр.Цена указана без учета бриллианта. Модель создана под бриллиант около 0,90-1,00 карат с&nbsp;размерами 6,0&times;6,5&nbsp;мм</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="page__recommended-products">
+				<div class="recommended-products__container">
+					<h2 class="recommended-products__title title-middle">Рекомендуемые товары:</h2>
+					<ul class="recommended-products__list">
+						<li class="recommended-products__item">
+							<article class="recommended-products__card card-product">
+								<div data-swiper class="card-product__swiper">
+									<div data-swiper-wrapper class="card-product__swiper-wrapper">
+										<div data-swiper-slide class="card-product__swiper-slide">
+											<div class="card-product__picture">
+												<img src="img/card/02.png" alt="product-card">
+											</div>
+										</div>
+										<div data-swiper-slide class="card-product__swiper-slide">
+											<div class="card-product__picture">
+												<img src="img/card/02.png" alt="product-card">
+											</div>
+										</div>
+										<div data-swiper-slide class="card-product__swiper-slide">
+											<div class="card-product__picture">
+												<img src="img/card/02.png" alt="product-card">
+											</div>
+										</div>
+									</div>
+									<div class="card-product__swiper-pagination"></div>
+								</div>
+								<h4 class="card-product__title">Бриллиант Радиант 0.31 карат 5/5 G VS1</h4>
+								<div class="card-product__prices">
+									<span class="card-product__price price">1 240 810 руб.</span>
+								</div>
+								<button class="card-product__btn btn" type="button">В корзину</button>
+							</article>
+						</li>
+						<li class="recommended-products__item">
+							<article class="recommended-products__card card-product">
+								<div data-swiper class="card-product__swiper">
+									<div data-swiper-wrapper class="card-product__swiper-wrapper">
+										<div data-swiper-slide class="card-product__swiper-slide">
+											<div class="card-product__picture">
+												<img src="img/card/02.png" alt="product-card">
+											</div>
+										</div>
+										<div data-swiper-slide class="card-product__swiper-slide">
+											<div class="card-product__picture">
+												<img src="img/card/02.png" alt="product-card">
+											</div>
+										</div>
+										<div data-swiper-slide class="card-product__swiper-slide">
+											<div class="card-product__picture">
+												<img src="img/card/02.png" alt="product-card">
+											</div>
+										</div>
+									</div>
+									<div class="card-product__swiper-pagination"></div>
+								</div>
+								<h4 class="card-product__title">Бриллиант Радиант 0.31 карат 5/5 G VS1</h4>
+								<div class="card-product__prices">
+									<span class="card-product__price price">1 240 810 руб.</span>
+								</div>
+								<button class="card-product__btn btn" type="button">В корзину</button>
+							</article>
+						</li>
+						<li class="recommended-products__item">
+							<article class="recommended-products__card card-product">
+								<div data-swiper class="card-product__swiper">
+									<div data-swiper-wrapper class="card-product__swiper-wrapper">
+										<div data-swiper-slide class="card-product__swiper-slide">
+											<div class="card-product__picture">
+												<img src="img/card/02.png" alt="product-card">
+											</div>
+										</div>
+										<div data-swiper-slide class="card-product__swiper-slide">
+											<div class="card-product__picture">
+												<img src="img/card/02.png" alt="product-card">
+											</div>
+										</div>
+										<div data-swiper-slide class="card-product__swiper-slide">
+											<div class="card-product__picture">
+												<img src="img/card/02.png" alt="product-card">
+											</div>
+										</div>
+									</div>
+									<div class="card-product__swiper-pagination"></div>
+								</div>
+								<h4 class="card-product__title">Бриллиант Радиант 0.31 карат 5/5 G VS1</h4>
+								<div class="card-product__prices">
+									<span class="card-product__price price">1 240 810 руб.</span>
+								</div>
+								<button class="card-product__btn btn" type="button">В корзину</button>
+							</article>
+						</li>
+					</ul>
+				</div>
+			</section>
+			<section class="page__help-service help-service">
+				<div class="help-service__container">
+					<h2 class="help-service__title title">Бриллианты</h2>
+					<div class="help-service__text main-text">
+						<p>Если в&nbsp;каталоге нет украшения, которое&nbsp;бы полностью соответствовало пожеланиям, мы&nbsp;готовы изготовить его на&nbsp;заказ. От&nbsp;клиента в&nbsp;этом случае потребуется образец дизайна на&nbsp;фото или эскиз. Консультант поможет подобрать камни и&nbsp;драгоценный металл для оправы&nbsp;&mdash; золото или платину. Укажите любимый тип огранки и&nbsp;способ крепления бриллианта. Мы&nbsp;воплотим ваши желания в&nbsp;роскошном ювелирном изделии.</p>
+					</div>
+				</div>
+			</section>
+		</main>
+		<footer class="wrapper__footer footer">
+			<div class="footer__container">
+				<ul class="footer__list">
+					<li class="footer__item"><a href="#">О компании</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+				</ul>
+				<ul class="footer__list">
+					<li class="footer__item"><a href="#">О компании</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+				</ul>
+				<span class="footer__copy">© 2002-2021 Северная бриллиантовая компания</span>
+			</div>
+		</footer>
+
+	</div>
+	<script src="js/app.min.js"></script>
+</body>
+
+</html>

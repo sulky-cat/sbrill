@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<title>Детали заказа</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<link rel="stylesheet" href="css/style.min.css">
+	<link rel="shortcut icon" href="favicon.ico">
+	<meta name="viewport" content="width=device-width">
+</head>
+
+<body>
+	<div class="wrapper">
+		<header class="wrapper__header header">
+			<div class="header__container">
+				<div class="header__top">
+					<button type="button" class="burger-btn" data-burger="open">
+						<span></span>
+					</button>
+					<nav class="burger-menu">
+						<button type="button" class="burger-menu__btn burger-btn" data-burger="close">
+							<span></span>
+						</button>
+						<a href="tel:+74993806064" class="burger-menu__link burger-menu__link_phone">
+							+7 499 380 60 64
+						</a>
+						<a href="#" class="burger-menu__link burger-menu__link_map">
+							Москва, ул. Смольная, 12
+						</a>
+						<button class="burger-menu__go-catalog" type="button" data-catalog="catalog-1">Каталог</button>
+						<ul class="burger-menu__list">
+							<li class="burger-menu__item"><a class="" href="#">Гарантии</a></li>
+							<li class="burger-menu__item"><a class="" href="#">Как купить</a></li>
+							<li class="burger-menu__item"><a class="" href="#">Блог</a></li>
+							<li class="burger-menu__item"><a class="" href="#">Контакты</a></li>
+						</ul>
+						<div class="burger-menu__sicial">
+							<a href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-wa"></use>
+								</svg>
+							</a>
+							<a href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-telegram"></use>
+								</svg>
+							</a>
+							<a class="long" href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-vk"></use>
+								</svg>
+							</a>
+							<a href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-message"></use>
+								</svg>
+							</a>
+						</div>
+						<div id="catalog-1" class="burger-menu__catalog-menu catalog-burger">
+							<button class="catalog-burger__back catalog-burger__back_hid" data-catalog="catalog-1">Назад</button>
+							<ul class="catalog-burger__catalog">
+								<li class="catalog-burger__item"><button data-catalog="catalog-2" type="button">Бриллианты</button></li>
+								<li class="catalog-burger__item"><a href="#">Кольца</a></li>
+								<li class="catalog-burger__item"><a href="#">Подвески</a></li>
+								<li class="catalog-burger__item"><a href="#">Серьги</a></li>
+								<li class="catalog-burger__item"><a href="#">На заказ</a></li>
+								<li class="catalog-burger__item"><a href="#">Опт</a></li>
+							</ul>
+						</div>
+						<div id="catalog-2" class="burger-menu__catalog-menu catalog-burger">
+							<button class="catalog-burger__back" data-catalog="catalog-2">Назад</button>
+							<ul class="catalog-burger__catalog">
+								<li class="catalog-burger__item"><a href="#">Пункт 1</a></li>
+								<li class="catalog-burger__item"><a href="#">Пунтк 2</a></li>
+							</ul>
+						</div>
+					</nav>
+					<a href="tel:+74993806064" class="header__phone">
+						<svg>
+							<use xlink:href="img/icons/icons.svg#svg-phone"></use>
+						</svg>
+					</a>
+					<a href="#" class="header__logo-mob"> </a>
+					<div class="header__account">
+						<a href="#" class="header__user">
+							<svg>
+								<use xlink:href="img/icons/icons.svg#svg-user"></use>
+							</svg>
+						</a>
+						<a href="#" class="header__cart">
+							<svg>
+								<use xlink:href="img/icons/icons.svg#svg-cart"></use>
+							</svg>
+							<span>8</span>
+						</a>
+					</div>
+				</div>
+				<div class="header__bottom">
+					<a href="#" class="header__logo logo" data-da=".header__logo-mob,991.98">
+						<span>
+							Северная
+							Бриллиантовая
+							компания
+						</span>
+					</a>
+					<ul class="header__catalog">
+						<li class="header__item text-ui"><a href="#">Бриллианты</a></li>
+						<li class="header__item text-ui"><a href="#">Кольца</a></li>
+						<li class="header__item text-ui"><a href="#">Подвески</a></li>
+						<li class="header__item text-ui"><a href="#">Серьги</a></li>
+						<li class="header__item text-ui"><a href="#">На заказ</a></li>
+						<li class="header__item text-ui"><a href="#">Опт</a></li>
+					</ul>
+					<button class="header__more-btn" type="button" data-catalog="catalog-1">•••</button>
+					<!-- .header__more -->
+				</div>
+			</div>
+		</header>
+		<div class="wrapper__breadcrumbs breadcrumbs">
+			<div class="breadcrumbs__container">
+				<ul class="breadcrumbs__list">
+					<li class="breadcrumbs__item"><a href="#">Главная</a></li>
+					<li class="breadcrumbs__item"><a>Бриллианты</a></li>
+				</ul>
+			</div>
+		</div>
+		<main class="wrapper__page page">
+			<section class="page__order-detail order-detail">
+				<div class="order-detail__container">
+					<h1 class="order-detail__title title">Заказ №124 от 08.06.2022</h1>
+					<a href="#" class="order-detail__link link">В список заказов</a>
+					<div class="order-detail__table-wrapper">
+						<div class="order-detail__product-info product-info">
+							<table class="product-info__table">
+								<tr class="product-info__row">
+									<td class="product-info__col">Текущий статус: </td>
+									<td class="product-info__col">Оплачен, формируется к отправке (04.07.2022)</td>
+								</tr>
+								<tr class="product-info__row">
+									<td class="product-info__col">Сумма: </td>
+									<td class="product-info__col">433 938 руб. </td>
+								</tr>
+							</table>
+						</div>
+					</div>
+					<div class="order-detail__table-wrapper">
+						<h2 class="order-detail__small-title">Данные вашей учетной записи</h2>
+						<div class="order-detail__product-info product-info">
+							<table class="product-info__table">
+								<tr class="product-info__row">
+									<td class="product-info__col">Учетная запись:</td>
+									<td class="product-info__col">Константин</td>
+								</tr>
+								<tr class="product-info__row">
+									<td class="product-info__col">Логин:</td>
+									<td class="product-info__col">email@severbrilliant.ru </td>
+								</tr>
+								<tr class="product-info__row">
+									<td class="product-info__col">Email адрес:</td>
+									<td class="product-info__col">email@severbrilliant.ru </td>
+								</tr>
+							</table>
+						</div>
+					</div>
+					<div class="order-detail__table-wrapper">
+						<h2 class="order-detail__small-title">Параметры заказа:</h2>
+						<div class="order-detail__product-info product-info">
+							<table class="product-info__table">
+								<tr class="product-info__row">
+									<td class="product-info__col">Тип плательщика:</td>
+									<td class="product-info__col">Физическое лицо</td>
+								</tr>
+							</table>
+						</div>
+					</div>
+					<div class="order-detail__table-wrapper">
+						<h2 class="order-detail__small-title">Личные данные:</h2>
+						<div class="order-detail__product-info product-info">
+							<table class="product-info__table">
+								<tr class="product-info__row">
+									<td class="product-info__col">Ф.И.О.:</td>
+									<td class="product-info__col">Константинопольский Константин Константинович</td>
+								</tr>
+								<tr class="product-info__row">
+									<td class="product-info__col">Email:</td>
+									<td class="product-info__col">email@severbrilliant.ru</td>
+								</tr>
+								<tr class="product-info__row">
+									<td class="product-info__col">Телефон:</td>
+									<td class="product-info__col">+79111111111</td>
+								</tr>
+							</table>
+						</div>
+					</div>
+					<div class="order-detail__table-wrapper">
+						<h2 class="order-detail__small-title">Данные для доставки:</h2>
+						<div class="order-detail__product-info product-info">
+							<table class="product-info__table">
+								<tr class="product-info__row">
+									<td class="product-info__col">Населённый пункт:</td>
+									<td class="product-info__col"> </td>
+								</tr>
+								<tr class="product-info__row">
+									<td class="product-info__col">Город:</td>
+									<td class="product-info__col">Москва</td>
+								</tr>
+								<tr class="product-info__row">
+									<td class="product-info__col">Комментарии покупателя:</td>
+									<td class="product-info__col">Коммент</td>
+								</tr>
+							</table>
+						</div>
+					</div>
+					<div class="order-detail__table-wrapper">
+						<h2 class="order-detail__small-title">Параметры доставки и оплаты:</h2>
+						<div class="order-detail__product-info product-info">
+							<table class="product-info__table">
+								<tr class="product-info__row">
+									<td class="product-info__col">Платёжная система: </td>
+									<td class="product-info__col">Банковские карты</td>
+								</tr>
+								<tr class="product-info__row">
+									<td class="product-info__col">Оплачен: </td>
+									<td class="product-info__col">Да (от 08.06.2022)</td>
+								</tr>
+								<tr class="product-info__row">
+									<td class="product-info__col">Служба доставки:</td>
+									<td class="product-info__col">СПЕЦСВЯЗЬ</td>
+								</tr>
+							</table>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="page__order-content order-content">
+				<div class="order-content__container">
+					<h2 class="order-content__title title-middle">Содержимое заказа:</h2>
+					<ul class="order-content__list">
+						<li class="order-content__item">
+							<article class="order-content__product product-cart">
+								<div class="product-cart__img"> <img src="img/card/01.png" alt="#"> </div>
+								<h4 class="product-cart__title">Бриллиант Радиант 0.31 карат 5/5 G VS1</h4>
+								<div class="product-cart__description main-text">Масса 0,3 карат, цвет 5, чистота 7, 4,34x4.32x2.53мм</div>
+								<div class="product-cart__price">
+									<span class="product-cart__price price">1 240 810 руб.</span>
+									<span class="product-cart__price price-old">1 440 810 руб.</span>
+									<button class="product-cart__del link" type="button">Удалить</button>
+								</div>
+							</article>
+						</li>
+						<li class="order-content__item">
+							<article class="order-content__product product-cart">
+								<div class="product-cart__img"> <img src="img/card/02.png" alt="#"> </div>
+								<h4 class="product-cart__title">Бриллиант Радиант 0.31 карат 5/5 G VS1</h4>
+								<div class="product-cart__description main-text"></div>
+								<div class="product-cart__price">
+									<span class="product-cart__price price">1 240 810 руб.</span>
+									<span class="product-cart__price price-old">1 440 810 руб.</span>
+									<button class="product-cart__del link" type="button">Удалить</button>
+								</div>
+							</article>
+						</li>
+					</ul>
+					<a href="#" class="order-content__link link">В список заказов</a>
+				</div>
+			</section>
+		</main>
+		<footer class="wrapper__footer footer">
+			<div class="footer__container">
+				<ul class="footer__list">
+					<li class="footer__item"><a href="#">О компании</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+				</ul>
+				<ul class="footer__list">
+					<li class="footer__item"><a href="#">О компании</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+				</ul>
+				<span class="footer__copy">© 2002-2021 Северная бриллиантовая компания</span>
+			</div>
+		</footer>
+	</div>
+	<script src="js/app.min.js"></script>
+</body>
+
+</html>

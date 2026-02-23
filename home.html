@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<title>Главная</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<link rel="stylesheet" href="css/style.min.css">
+	<link rel="shortcut icon" href="favicon.ico">
+	<meta name="viewport" content="width=device-width">
+</head>
+
+<body>
+	<div class="wrapper">
+		<header class="wrapper__header header">
+			<div class="header__container">
+				<div class="header__top">
+					<button type="button" class="burger-btn" data-burger="open">
+						<span></span>
+					</button>
+					<nav class="burger-menu">
+						<button type="button" class="burger-menu__btn burger-btn" data-burger="close">
+							<span></span>
+						</button>
+						<a href="tel:+74993806064" class="burger-menu__link burger-menu__link_phone">
+							+7 499 380 60 64
+						</a>
+						<a href="#" class="burger-menu__link burger-menu__link_map">
+							Москва, ул. Смольная, 12
+						</a>
+						<button class="burger-menu__go-catalog" type="button" data-catalog="catalog-1">Каталог</button>
+						<ul class="burger-menu__list">
+							<li class="burger-menu__item"><a class="" href="#">Гарантии</a></li>
+							<li class="burger-menu__item"><a class="" href="#">Как купить</a></li>
+							<li class="burger-menu__item"><a class="" href="#">Блог</a></li>
+							<li class="burger-menu__item"><a class="" href="#">Контакты</a></li>
+						</ul>
+						<div class="burger-menu__sicial">
+							<a href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-wa"></use>
+								</svg>
+							</a>
+							<a href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-telegram"></use>
+								</svg>
+							</a>
+							<a class="long" href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-vk"></use>
+								</svg>
+							</a>
+							<a href="#">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#svg-message"></use>
+								</svg>
+							</a>
+						</div>
+						<div id="catalog-1" class="burger-menu__catalog-menu catalog-burger">
+							<button class="catalog-burger__back catalog-burger__back_hid" data-catalog="catalog-1">Назад</button>
+							<ul class="catalog-burger__catalog">
+								<li class="catalog-burger__item"><button data-catalog="catalog-2" type="button">Бриллианты</button></li>
+								<li class="catalog-burger__item"><a href="#">Кольца</a></li>
+								<li class="catalog-burger__item"><a href="#">Подвески</a></li>
+								<li class="catalog-burger__item"><a href="#">Серьги</a></li>
+								<li class="catalog-burger__item"><a href="#">На заказ</a></li>
+								<li class="catalog-burger__item"><a href="#">Опт</a></li>
+							</ul>
+						</div>
+						<div id="catalog-2" class="burger-menu__catalog-menu catalog-burger">
+							<button class="catalog-burger__back" data-catalog="catalog-2">Назад</button>
+							<ul class="catalog-burger__catalog">
+								<li class="catalog-burger__item"><a href="#">Пункт 1</a></li>
+								<li class="catalog-burger__item"><a href="#">Пунтк 2</a></li>
+							</ul>
+						</div>
+					</nav>
+					<a href="tel:+74993806064" class="header__phone">
+						<svg>
+							<use xlink:href="img/icons/icons.svg#svg-phone"></use>
+						</svg>
+					</a>
+					<a href="#" class="header__logo-mob"> </a>
+					<div class="header__account">
+						<a href="#" class="header__user">
+							<svg>
+								<use xlink:href="img/icons/icons.svg#svg-user"></use>
+							</svg>
+						</a>
+						<a href="#" class="header__cart">
+							<svg>
+								<use xlink:href="img/icons/icons.svg#svg-cart"></use>
+							</svg>
+							<span>8</span>
+						</a>
+					</div>
+				</div>
+				<div class="header__bottom">
+					<a href="#" class="header__logo logo" data-da=".header__logo-mob,991.98">
+						<span>
+							Северная
+							Бриллиантовая
+							компания
+						</span>
+					</a>
+					<ul class="header__catalog">
+						<li class="header__item text-ui"><a href="#">Бриллианты</a></li>
+						<li class="header__item text-ui"><a href="#">Кольца</a></li>
+						<li class="header__item text-ui"><a href="#">Подвески</a></li>
+						<li class="header__item text-ui"><a href="#">Серьги</a></li>
+						<li class="header__item text-ui"><a href="#">На заказ</a></li>
+						<li class="header__item text-ui"><a href="#">Опт</a></li>
+					</ul>
+					<button class="header__more-btn" type="button" data-catalog="catalog-1">•••</button>
+					<!-- .header__more -->
+				</div>
+			</div>
+		</header>
+		<main class="wrapper__page page">
+			<div class="page__main-banner main-banner">
+				<div class="main-banner__container">
+					<img src="img/home/banner.png" alt="banner">
+				</div>
+			</div>
+			<section class="page__home-catalog home-catalog">
+				<div class="home-catalog__container">
+					<h2 class="home-catalog__title title-middle">Кольца с бриллиантами</h2>
+					<div class="home-catalog__items">
+						<article class="home-catalog__item card-home-catalog">
+							<a href="#" class="card-home-catalog__img"><img src="img/card/03.png" alt="#"></a>
+							<h4 class="card-home-catalog__title "><a href="#">Один бриллиант</a></h4>
+						</article>
+						<article class="home-catalog__item card-home-catalog">
+							<a href="#" class="card-home-catalog__img"><img src="img/card/04.png" alt="#"></a>
+							<h4 class="card-home-catalog__title "><a href="#">Несколько бриллиантов</a></h4>
+						</article>
+						<article class="home-catalog__item card-home-catalog">
+							<a href="#" class="card-home-catalog__img"><img src="img/card/05.png" alt="#"></a>
+							<h4 class="card-home-catalog__title "><a href="#">Бриллиантовая дорожка</a></h4>
+						</article>
+					</div>
+					<button class="home-catalog__button link">Все кольца</button>
+				</div>
+			</section>
+			<section class="page__home-catalog home-catalog">
+				<div class="home-catalog__container">
+					<h2 class="home-catalog__title title-middle">Выбрать бриллиант</h2>
+					<div data-tabs data-tabs-animate class="home-catalog__tabs tabs-home">
+						<nav data-tabs-titles class="tabs-home__navigation">
+							<button type="submit" class="tabs-home__title _tab-active">Цена</button>
+							<button type="submit" class="tabs-home__title">Размер</button>
+							<button type="submit" class="tabs-home__title">Форма</button>
+						</nav>
+						<div data-tabs-body class="tabs-home__content">
+							<div class="tabs-home__body">
+								<div class="tabs-home__links">
+									<a href="#">До 50 тыс. руб.</a>
+									<a href="#">50-100 тыс. руб.</a>
+									<a href="#">100-500 тыс. руб.</a>
+									<a href="#">От 500 тыс. руб</a>
+								</div>
+							</div>
+							<div class="tabs-home__body">
+								<div class="tabs-home__links">
+									<a href="#">До 0.29 карат</a>
+									<a href="#">0.30-0.69 карат.</a>
+									<a href="#">0.70-0.99 карат</a>
+									<a href="#">От 1.00 карата</a>
+								</div>
+							</div>
+							<div class="tabs-home__body">
+								<div class="tabs-home__type-filter type-filter type-filter_no-scroll">
+									<button class="type-filter__item">
+										<span class="type-filter__picture">
+											<img src="img/filter/round.png" alt="Круглый">
+										</span>
+										<span class="type-filter__name">Круглый</span>
+									</button>
+									<button class="type-filter__item">
+										<span class="type-filter__picture">
+											<img src="img/filter/heart.png" alt="Сердце">
+										</span>
+										<span class="type-filter__name">Сердце</span>
+									</button>
+									<button class="type-filter__item">
+										<span class="type-filter__picture">
+											<img src="img/filter/princess.png" alt="Принцесса">
+										</span>
+										<span class="type-filter__name">Принцесса</span>
+									</button>
+									<button class="type-filter__item">
+										<span class="type-filter__picture">
+											<img src="img/filter/marquise.png" alt="Маркиз">
+										</span>
+										<span class="type-filter__name">Маркиз</span>
+									</button>
+									<button class="type-filter__item">
+										<span class="type-filter__picture">
+											<img src="img/filter/cushion.png" alt="Кушон">
+										</span>
+										<span class="type-filter__name">Кушон</span>
+									</button>
+									<button class="type-filter__item">
+										<span class="type-filter__picture">
+											<img src="img/filter/round.png" alt="Круглый">
+										</span>
+										<span class="type-filter__name">Круглый</span>
+									</button>
+									<button class="type-filter__item">
+										<span class="type-filter__picture">
+											<img src="img/filter/heart.png" alt="Сердце">
+										</span>
+										<span class="type-filter__name">Сердце</span>
+									</button>
+									<button class="type-filter__item">
+										<span class="type-filter__picture">
+											<img src="img/filter/princess.png" alt="Принцесса">
+										</span>
+										<span class="type-filter__name">Принцесса</span>
+									</button>
+									<button class="type-filter__item">
+										<span class="type-filter__picture">
+											<img src="img/filter/heart.png" alt="Сердце">
+										</span>
+										<span class="type-filter__name">Сердце</span>
+									</button>
+									<button class="type-filter__item">
+										<span class="type-filter__picture">
+											<img src="img/filter/princess.png" alt="Принцесса">
+										</span>
+										<span class="type-filter__name">Принцесса</span>
+									</button>
+								</div>
+							</div>
+						</div>
+					</div>
+					<button class="home-catalog__button link">Все бриллианты</button>
+				</div>
+			</section>
+			<div class="page__home-catalog home-catalog">
+				<div class="home-catalog__container">
+					<div class="home-catalog__items">
+						<article class="home-catalog__item card-home-catalog">
+							<h4 class="card-home-catalog__title "><a href="#">Серьги с бриллиантами</a></h4>
+							<a href="#" class="card-home-catalog__img"><img src="img/card/06.png" alt="#"></a>
+						</article>
+						<article class="home-catalog__item card-home-catalog">
+							<h4 class="card-home-catalog__title "><a href="#">Подвески с бриллиантами</a></h4>
+							<a href="#" class="card-home-catalog__img"><img src="img/card/07.png" alt="#"></a>
+						</article>
+						<article class="home-catalog__item card-home-catalog">
+							<h4 class="card-home-catalog__title "><a href="#">Изделия с бриллиантами на заказ</a></h4>
+							<a href="#" class="card-home-catalog__img"><img src="img/card/08.png" alt="#"></a>
+						</article>
+					</div>
+				</div>
+			</div>
+			<div class="page__video">
+				<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+			</div>
+			<div class="page__main-text main-text">
+				<div class="main-text__container">
+					<h3>Якутские бриллианты</h3>
+					<p>
+						Якутские бриллианты от нашей компании - это драгоценные камни с идеальной огранкой, кропотливая ручная работа, отличный инвестиционный актив, а также часть волшебного мира, символом которого является бриллиант. Мы специализируемся на продаже бриллиантов высшей категории качества. Мы постоянно стремимся, чтобы каждое сделанное нами ювелирное украшение, было неповторимым и идеальным в своем роде.
+					</p>
+					<p>
+						Добро пожаловать на официальный сайт нашей «Северной бриллиантовой компании». В нашем интернет-магазине можно недорого купить Якутские бриллианты в Москве.
+					</p>
+					<h4>В нашем каталоге представлены</h4>
+					<ul>
+						<li><a class="link" href="#">Кольца</a></li>
+						<li><a class="link" href="#">Серьги</a></li>
+						<li><a class="link" href="#">Подвески</a></li>
+						<li><a class="link" href="#">Алмазы</a></li>
+						<li>
+							По форме:
+							<a class="link" href="#">Круглый</a>,
+							<a class="link" href="#">Изумруд</a>,
+							<a class="link" href="#">Маркиз</a>,
+							<a class="link" href="#">Сердце</a>,
+							<a class="link" href="#">Радиант</a>,
+							<a class="link" href="#">Кушон</a>,
+							<a class="link" href="#">Овал</a>,
+							<a class="link" href="#">Груша</a>,
+							<a class="link" href="#">Принцесса</a>.
+						</li>
+						<li>
+							По весу:
+							<a class="link" href="#">0.2 карата</a>,
+							<a class="link" href="#">0.25 карат</a>,
+							<a class="link" href="#">0.3 карата</a>,
+							<a class="link" href="#">0.4 карата</a>,
+							<a class="link" href="#">0.5 карат</a>,
+							<a class="link" href="#">0.6 карат</a>,
+							<a class="link" href="#">0.7 карат</a>,
+							<a class="link" href="#">1 карат</a>,
+							<a class="link" href="#">1.5 карата</a>.
+							<a class="link" href="#">2 карата</a>.
+						</li>
+					</ul>
+					<h4>Наши основные преимущества</h4>
+					<ul>
+						<li>Работаем с 2002 года.</li>
+						<li>Состоим на специальном учёте в ГИИС ДМДК.</li>
+						<li>Выгодные цены от производителя.</li>
+						<li>Возможна доставка в любой регион России на дом.</li>
+						<li>Обладаем высокой экспертизой.</li>
+						<li>Наши мастера готовы создать для вас уникальные изделия.</li>
+					</ul>
+					<p>Если вы хотите заказать бриллиант из Якутии с сертификатом, свяжетесь с нашим консультантом по контактному номеру +7 (499) 380-60-64.</p>
+				</div>
+			</div>
+
+		</main>
+		<footer class="wrapper__footer footer">
+			<div class="footer__container">
+				<ul class="footer__list">
+					<li class="footer__item"><a href="#">О компании</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+				</ul>
+				<ul class="footer__list">
+					<li class="footer__item"><a href="#">О компании</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+					<li class="footer__item"><a href="#">Наши бриллианты</a></li>
+				</ul>
+				<span class="footer__copy">© 2002-2021 Северная бриллиантовая компания</span>
+			</div>
+		</footer>
+
+	</div>
+	<script src="js/app.min.js"></script>
+</body>
+
+</html>
